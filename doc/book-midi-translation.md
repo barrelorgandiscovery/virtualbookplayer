@@ -1,6 +1,8 @@
 # Translate a .book file to MIDI
 
-A `.book` file describes a cardboard music book. This player speaks MIDI. The YAML file is the small table that says which cardboard track becomes which MIDI note.
+[Version française](book-midi-translation.fr.md)
+
+A `.book` file describes a cardboard music book. This player speaks MIDI. It can also read these files and translate them dynamically to MIDI, using the configuration described in this article. The YAML file is the small table that says which cardboard track becomes which MIDI note.
 
 You write one YAML file per instrument scale. Every book punched for that scale can share it.
 

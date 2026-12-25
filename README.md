@@ -91,4 +91,5 @@ feel free to create a pull request and provide other languages translations
 ## Technical
 
 - [Translate a .book file to MIDI](doc/book-midi-translation.md) — how to write the YAML file that maps a Barrel Organ Discovery book scale to MIDI notes, drums, and registers.
+- [Traduire un fichier .book en MIDI](doc/book-midi-translation.fr.md) — comment écrire le fichier YAML qui associe la gamme d’un carton Barrel Organ Discovery aux notes MIDI, percussions et registres.
 
